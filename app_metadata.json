@@ -1,0 +1,533 @@
+{
+  "appgroup_id": "6967c9f61c414df4a98a5f26",
+  "appgroup_name": "Veranstaltungsmanagement",
+  "apps": {
+    "veranstaltung": {
+      "app_id": "6967c9b1bd63cba8811573cf",
+      "name": "Veranstaltung",
+      "controls": {
+        "veranstaltungsname": {
+          "identifier": "veranstaltungsname",
+          "label": "Veranstaltungsname",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text",
+          "description": "A string value not longer than 4000 characters (or `null`)."
+        },
+        "beschreibung": {
+          "identifier": "beschreibung",
+          "label": "Beschreibung",
+          "type": "string",
+          "subtype": "textarea",
+          "fulltype": "string/textarea",
+          "description": "A string value that can contain multiple lines of text (or `null`)."
+        },
+        "startdatum": {
+          "identifier": "startdatum",
+          "label": "Startdatum und -uhrzeit",
+          "type": "date",
+          "subtype": "datetimeminute",
+          "fulltype": "date/datetimeminute",
+          "description": "A specific moment in time consisting of year, month, day, hour and minute. (Or `null`/`None`)\n\nThe field value will be a string in the format `<YYYY>-<MM>-<DD>T<HH>:<MM>` or `null`.\n\nFor example: `1879-03-14T11:30`."
+        },
+        "enddatum": {
+          "identifier": "enddatum",
+          "label": "Enddatum und -uhrzeit",
+          "type": "date",
+          "subtype": "datetimeminute",
+          "fulltype": "date/datetimeminute",
+          "description": "A specific moment in time consisting of year, month, day, hour and minute. (Or `null`/`None`)\n\nThe field value will be a string in the format `<YYYY>-<MM>-<DD>T<HH>:<MM>` or `null`.\n\nFor example: `1879-03-14T11:30`."
+        },
+        "hausnummer": {
+          "identifier": "hausnummer",
+          "label": "Hausnummer",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text",
+          "description": "A string value not longer than 4000 characters (or `null`)."
+        },
+        "postleitzahl": {
+          "identifier": "postleitzahl",
+          "label": "Postleitzahl",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text",
+          "description": "A string value not longer than 4000 characters (or `null`)."
+        },
+        "stadt": {
+          "identifier": "stadt",
+          "label": "Stadt",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text",
+          "description": "A string value not longer than 4000 characters (or `null`)."
+        },
+        "maximale_teilnehmerzahl": {
+          "identifier": "maximale_teilnehmerzahl",
+          "label": "Maximale Teilnehmerzahl",
+          "type": "number",
+          "subtype": null,
+          "fulltype": "number",
+          "description": "A decimal number value (or `null`).",
+          "precision": null
+        },
+        "veranstaltungsort": {
+          "identifier": "veranstaltungsort",
+          "label": "Veranstaltungsort/Venue",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text",
+          "description": "A string value not longer than 4000 characters (or `null`)."
+        },
+        "strasse": {
+          "identifier": "strasse",
+          "label": "Stra\u00dfe",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text",
+          "description": "A string value not longer than 4000 characters (or `null`)."
+        }
+      }
+    },
+    "fachprogramm": {
+      "app_id": "6967c9bb0305a379a31816ac",
+      "name": "Fachprogramm",
+      "controls": {
+        "veranstaltung": {
+          "identifier": "veranstaltung",
+          "label": "Veranstaltung",
+          "type": "applookup",
+          "subtype": "select",
+          "fulltype": "applookup/select",
+          "description": "A reference to another LivingApp record from a target lookup app (or `null`).\n\nThe field value will be a valid record URL in the form `https://<hostname>/rest/apps/<app-id>/records/<record-id>` or `null`.",
+          "lookup_app": "https://my.living-apps.de/rest/apps/6967c9b1bd63cba8811573cf"
+        },
+        "sitzungstitel": {
+          "identifier": "sitzungstitel",
+          "label": "Sitzungstitel",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text",
+          "description": "A string value not longer than 4000 characters (or `null`)."
+        },
+        "sitzungsbeschreibung": {
+          "identifier": "sitzungsbeschreibung",
+          "label": "Beschreibung",
+          "type": "string",
+          "subtype": "textarea",
+          "fulltype": "string/textarea",
+          "description": "A string value that can contain multiple lines of text (or `null`)."
+        },
+        "referent": {
+          "identifier": "referent",
+          "label": "Referent/Sprecher",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text",
+          "description": "A string value not longer than 4000 characters (or `null`)."
+        },
+        "datum_uhrzeit": {
+          "identifier": "datum_uhrzeit",
+          "label": "Datum und Uhrzeit",
+          "type": "date",
+          "subtype": "datetimeminute",
+          "fulltype": "date/datetimeminute",
+          "description": "A specific moment in time consisting of year, month, day, hour and minute. (Or `null`/`None`)\n\nThe field value will be a string in the format `<YYYY>-<MM>-<DD>T<HH>:<MM>` or `null`.\n\nFor example: `1879-03-14T11:30`."
+        },
+        "dauer_minuten": {
+          "identifier": "dauer_minuten",
+          "label": "Dauer (Minuten)",
+          "type": "number",
+          "subtype": null,
+          "fulltype": "number",
+          "description": "A decimal number value (or `null`).",
+          "precision": null
+        },
+        "raum": {
+          "identifier": "raum",
+          "label": "Raum/Ort",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text",
+          "description": "A string value not longer than 4000 characters (or `null`)."
+        },
+        "maximale_teilnehmer": {
+          "identifier": "maximale_teilnehmer",
+          "label": "Maximale Teilnehmerzahl",
+          "type": "number",
+          "subtype": null,
+          "fulltype": "number",
+          "description": "A decimal number value (or `null`).",
+          "precision": null
+        }
+      }
+    },
+    "rahmenprogramm": {
+      "app_id": "6967c9bc7ee53c450816c820",
+      "name": "Rahmenprogramm",
+      "controls": {
+        "veranstaltung": {
+          "identifier": "veranstaltung",
+          "label": "Veranstaltung",
+          "type": "applookup",
+          "subtype": "select",
+          "fulltype": "applookup/select",
+          "description": "A reference to another LivingApp record from a target lookup app (or `null`).\n\nThe field value will be a valid record URL in the form `https://<hostname>/rest/apps/<app-id>/records/<record-id>` or `null`.",
+          "lookup_app": "https://my.living-apps.de/rest/apps/6967c9b1bd63cba8811573cf"
+        },
+        "aktivitaetsname": {
+          "identifier": "aktivitaetsname",
+          "label": "Name der Aktivit\u00e4t",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text",
+          "description": "A string value not longer than 4000 characters (or `null`)."
+        },
+        "aktivitaetsbeschreibung": {
+          "identifier": "aktivitaetsbeschreibung",
+          "label": "Beschreibung",
+          "type": "string",
+          "subtype": "textarea",
+          "fulltype": "string/textarea",
+          "description": "A string value that can contain multiple lines of text (or `null`)."
+        },
+        "datum_uhrzeit": {
+          "identifier": "datum_uhrzeit",
+          "label": "Datum und Uhrzeit",
+          "type": "date",
+          "subtype": "datetimeminute",
+          "fulltype": "date/datetimeminute",
+          "description": "A specific moment in time consisting of year, month, day, hour and minute. (Or `null`/`None`)\n\nThe field value will be a string in the format `<YYYY>-<MM>-<DD>T<HH>:<MM>` or `null`.\n\nFor example: `1879-03-14T11:30`."
+        },
+        "ort": {
+          "identifier": "ort",
+          "label": "Treffpunkt/Ort",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text",
+          "description": "A string value not longer than 4000 characters (or `null`)."
+        },
+        "maximale_teilnehmer": {
+          "identifier": "maximale_teilnehmer",
+          "label": "Maximale Teilnehmerzahl",
+          "type": "number",
+          "subtype": null,
+          "fulltype": "number",
+          "description": "A decimal number value (or `null`).",
+          "precision": null
+        },
+        "kosten": {
+          "identifier": "kosten",
+          "label": "Kosten pro Person (EUR)",
+          "type": "number",
+          "subtype": null,
+          "fulltype": "number",
+          "description": "A decimal number value (or `null`).",
+          "precision": null
+        }
+      }
+    },
+    "teilnehmer": {
+      "app_id": "6967c9bc40c89dcb8c20f79d",
+      "name": "Teilnehmer",
+      "controls": {
+        "vorname": {
+          "identifier": "vorname",
+          "label": "Vorname",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text",
+          "description": "A string value not longer than 4000 characters (or `null`)."
+        },
+        "nachname": {
+          "identifier": "nachname",
+          "label": "Nachname",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text",
+          "description": "A string value not longer than 4000 characters (or `null`)."
+        },
+        "email": {
+          "identifier": "email",
+          "label": "E-Mail-Adresse",
+          "type": "string",
+          "subtype": "email",
+          "fulltype": "string/email",
+          "description": "A valid email address (or `null`)."
+        },
+        "telefon": {
+          "identifier": "telefon",
+          "label": "Telefonnummer",
+          "type": "string",
+          "subtype": "tel",
+          "fulltype": "string/tel",
+          "description": "A valid telephone number. Might include country prefix and should include area code (or `null`)."
+        },
+        "organisation": {
+          "identifier": "organisation",
+          "label": "Organisation/Firma",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text",
+          "description": "A string value not longer than 4000 characters (or `null`)."
+        },
+        "veranstaltung": {
+          "identifier": "veranstaltung",
+          "label": "Veranstaltung",
+          "type": "applookup",
+          "subtype": "select",
+          "fulltype": "applookup/select",
+          "description": "A reference to another LivingApp record from a target lookup app (or `null`).\n\nThe field value will be a valid record URL in the form `https://<hostname>/rest/apps/<app-id>/records/<record-id>` or `null`.",
+          "lookup_app": "https://my.living-apps.de/rest/apps/6967c9b1bd63cba8811573cf"
+        },
+        "fachprogramm_auswahl": {
+          "identifier": "fachprogramm_auswahl",
+          "label": "Ausgew\u00e4hlte Fachprogramm-Sitzungen",
+          "type": "applookup",
+          "subtype": "select",
+          "fulltype": "applookup/select",
+          "description": "A reference to another LivingApp record from a target lookup app (or `null`).\n\nThe field value will be a valid record URL in the form `https://<hostname>/rest/apps/<app-id>/records/<record-id>` or `null`.",
+          "lookup_app": "https://my.living-apps.de/rest/apps/6967c9bb0305a379a31816ac"
+        },
+        "rahmenprogramm_auswahl": {
+          "identifier": "rahmenprogramm_auswahl",
+          "label": "Ausgew\u00e4hlte Rahmenprogramm-Aktivit\u00e4ten",
+          "type": "applookup",
+          "subtype": "select",
+          "fulltype": "applookup/select",
+          "description": "A reference to another LivingApp record from a target lookup app (or `null`).\n\nThe field value will be a valid record URL in the form `https://<hostname>/rest/apps/<app-id>/records/<record-id>` or `null`.",
+          "lookup_app": "https://my.living-apps.de/rest/apps/6967c9bc7ee53c450816c820"
+        },
+        "ernaehrungsanforderungen": {
+          "identifier": "ernaehrungsanforderungen",
+          "label": "Ern\u00e4hrungsanforderungen",
+          "type": "string",
+          "subtype": "textarea",
+          "fulltype": "string/textarea",
+          "description": "A string value that can contain multiple lines of text (or `null`)."
+        },
+        "besondere_beduerfnisse": {
+          "identifier": "besondere_beduerfnisse",
+          "label": "Besondere Bed\u00fcrfnisse",
+          "type": "string",
+          "subtype": "textarea",
+          "fulltype": "string/textarea",
+          "description": "A string value that can contain multiple lines of text (or `null`)."
+        }
+      }
+    },
+    "begleitpersonen": {
+      "app_id": "6967c9bdf3e5f069f0f6f253",
+      "name": "Begleitpersonen",
+      "controls": {
+        "vorname": {
+          "identifier": "vorname",
+          "label": "Vorname",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text",
+          "description": "A string value not longer than 4000 characters (or `null`)."
+        },
+        "teilnehmer": {
+          "identifier": "teilnehmer",
+          "label": "Zugeh\u00f6riger Teilnehmer",
+          "type": "applookup",
+          "subtype": "select",
+          "fulltype": "applookup/select",
+          "description": "A reference to another LivingApp record from a target lookup app (or `null`).\n\nThe field value will be a valid record URL in the form `https://<hostname>/rest/apps/<app-id>/records/<record-id>` or `null`.",
+          "lookup_app": "https://my.living-apps.de/rest/apps/6967c9bc40c89dcb8c20f79d"
+        },
+        "veranstaltung": {
+          "identifier": "veranstaltung",
+          "label": "Veranstaltung",
+          "type": "applookup",
+          "subtype": "select",
+          "fulltype": "applookup/select",
+          "description": "A reference to another LivingApp record from a target lookup app (or `null`).\n\nThe field value will be a valid record URL in the form `https://<hostname>/rest/apps/<app-id>/records/<record-id>` or `null`.",
+          "lookup_app": "https://my.living-apps.de/rest/apps/6967c9b1bd63cba8811573cf"
+        },
+        "nachname": {
+          "identifier": "nachname",
+          "label": "Nachname",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text",
+          "description": "A string value not longer than 4000 characters (or `null`)."
+        },
+        "beziehung": {
+          "identifier": "beziehung",
+          "label": "Beziehung zum Teilnehmer",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text",
+          "description": "A string value not longer than 4000 characters (or `null`)."
+        },
+        "rahmenprogramm_auswahl": {
+          "identifier": "rahmenprogramm_auswahl",
+          "label": "Ausgew\u00e4hlte Rahmenprogramm-Aktivit\u00e4ten",
+          "type": "applookup",
+          "subtype": "select",
+          "fulltype": "applookup/select",
+          "description": "A reference to another LivingApp record from a target lookup app (or `null`).\n\nThe field value will be a valid record URL in the form `https://<hostname>/rest/apps/<app-id>/records/<record-id>` or `null`.",
+          "lookup_app": "https://my.living-apps.de/rest/apps/6967c9bc7ee53c450816c820"
+        },
+        "ernaehrungsanforderungen": {
+          "identifier": "ernaehrungsanforderungen",
+          "label": "Ern\u00e4hrungsanforderungen",
+          "type": "string",
+          "subtype": "textarea",
+          "fulltype": "string/textarea",
+          "description": "A string value that can contain multiple lines of text (or `null`)."
+        }
+      }
+    },
+    "veranstaltungsanmeldung": {
+      "app_id": "6967c9beb4d1f8aea5d0c853",
+      "name": "Veranstaltungsanmeldung",
+      "controls": {
+        "veranstaltung": {
+          "identifier": "veranstaltung",
+          "label": "Veranstaltung",
+          "type": "applookup",
+          "subtype": "select",
+          "fulltype": "applookup/select",
+          "description": "A reference to another LivingApp record from a target lookup app (or `null`).\n\nThe field value will be a valid record URL in the form `https://<hostname>/rest/apps/<app-id>/records/<record-id>` or `null`.",
+          "lookup_app": "https://my.living-apps.de/rest/apps/6967c9b1bd63cba8811573cf"
+        },
+        "teilnehmer_vorname": {
+          "identifier": "teilnehmer_vorname",
+          "label": "Vorname",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text",
+          "description": "A string value not longer than 4000 characters (or `null`)."
+        },
+        "teilnehmer_nachname": {
+          "identifier": "teilnehmer_nachname",
+          "label": "Nachname",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text",
+          "description": "A string value not longer than 4000 characters (or `null`)."
+        },
+        "teilnehmer_email": {
+          "identifier": "teilnehmer_email",
+          "label": "E-Mail-Adresse",
+          "type": "string",
+          "subtype": "email",
+          "fulltype": "string/email",
+          "description": "A valid email address (or `null`)."
+        },
+        "teilnehmer_telefon": {
+          "identifier": "teilnehmer_telefon",
+          "label": "Telefonnummer",
+          "type": "string",
+          "subtype": "tel",
+          "fulltype": "string/tel",
+          "description": "A valid telephone number. Might include country prefix and should include area code (or `null`)."
+        },
+        "teilnehmer_organisation": {
+          "identifier": "teilnehmer_organisation",
+          "label": "Organisation/Firma",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text",
+          "description": "A string value not longer than 4000 characters (or `null`)."
+        },
+        "fachprogramm_auswahl": {
+          "identifier": "fachprogramm_auswahl",
+          "label": "Fachprogramm-Sitzungen",
+          "type": "applookup",
+          "subtype": "select",
+          "fulltype": "applookup/select",
+          "description": "A reference to another LivingApp record from a target lookup app (or `null`).\n\nThe field value will be a valid record URL in the form `https://<hostname>/rest/apps/<app-id>/records/<record-id>` or `null`.",
+          "lookup_app": "https://my.living-apps.de/rest/apps/6967c9bb0305a379a31816ac"
+        },
+        "rahmenprogramm_auswahl": {
+          "identifier": "rahmenprogramm_auswahl",
+          "label": "Rahmenprogramm-Aktivit\u00e4ten",
+          "type": "applookup",
+          "subtype": "select",
+          "fulltype": "applookup/select",
+          "description": "A reference to another LivingApp record from a target lookup app (or `null`).\n\nThe field value will be a valid record URL in the form `https://<hostname>/rest/apps/<app-id>/records/<record-id>` or `null`.",
+          "lookup_app": "https://my.living-apps.de/rest/apps/6967c9bc7ee53c450816c820"
+        },
+        "teilnehmer_ernaehrung": {
+          "identifier": "teilnehmer_ernaehrung",
+          "label": "Ern\u00e4hrungsanforderungen",
+          "type": "string",
+          "subtype": "textarea",
+          "fulltype": "string/textarea",
+          "description": "A string value that can contain multiple lines of text (or `null`)."
+        },
+        "teilnehmer_beduerfnisse": {
+          "identifier": "teilnehmer_beduerfnisse",
+          "label": "Besondere Bed\u00fcrfnisse",
+          "type": "string",
+          "subtype": "textarea",
+          "fulltype": "string/textarea",
+          "description": "A string value that can contain multiple lines of text (or `null`)."
+        },
+        "begleitperson_vorhanden": {
+          "identifier": "begleitperson_vorhanden",
+          "label": "Ich reise mit einer Begleitperson an",
+          "type": "bool",
+          "subtype": null,
+          "fulltype": "bool",
+          "description": "A boolean value, i.e. `true` or `false` (or `null`)."
+        },
+        "begleitperson_vorname": {
+          "identifier": "begleitperson_vorname",
+          "label": "Vorname der Begleitperson",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text",
+          "description": "A string value not longer than 4000 characters (or `null`)."
+        },
+        "begleitperson_nachname": {
+          "identifier": "begleitperson_nachname",
+          "label": "Nachname der Begleitperson",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text",
+          "description": "A string value not longer than 4000 characters (or `null`)."
+        },
+        "begleitperson_beziehung": {
+          "identifier": "begleitperson_beziehung",
+          "label": "Beziehung zum Teilnehmer",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text",
+          "description": "A string value not longer than 4000 characters (or `null`)."
+        },
+        "begleitperson_rahmenprogramm": {
+          "identifier": "begleitperson_rahmenprogramm",
+          "label": "Rahmenprogramm f\u00fcr Begleitperson",
+          "type": "applookup",
+          "subtype": "select",
+          "fulltype": "applookup/select",
+          "description": "A reference to another LivingApp record from a target lookup app (or `null`).\n\nThe field value will be a valid record URL in the form `https://<hostname>/rest/apps/<app-id>/records/<record-id>` or `null`.",
+          "lookup_app": "https://my.living-apps.de/rest/apps/6967c9bc7ee53c450816c820"
+        },
+        "begleitperson_ernaehrung": {
+          "identifier": "begleitperson_ernaehrung",
+          "label": "Ern\u00e4hrungsanforderungen der Begleitperson",
+          "type": "string",
+          "subtype": "textarea",
+          "fulltype": "string/textarea",
+          "description": "A string value that can contain multiple lines of text (or `null`)."
+        }
+      }
+    }
+  },
+  "metadata": {
+    "apps_list": [
+      "Veranstaltung",
+      "Fachprogramm",
+      "Rahmenprogramm",
+      "Teilnehmer",
+      "Begleitpersonen",
+      "Veranstaltungsanmeldung"
+    ]
+  }
+}
